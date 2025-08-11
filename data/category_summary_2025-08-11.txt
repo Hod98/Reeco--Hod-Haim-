@@ -1,0 +1,12 @@
+Meat & Seafood|1199
+Disposables|857
+Frozen Foods|553
+Canned & Dry|545
+Bakery & Bread|516
+Dairy & Eggs|463
+Produce|448
+Beverages|308
+Equipment & Supplies|193
+Chemicals|154
+|1
+|1
